@@ -13,11 +13,13 @@ Repository: https://github.com/mahbubul-haq-bhuiyan/Solar_Radiation_ESN_CNN
 
 ## Data (GitHub Release asset)
 
-`merged_output.csv` (6,881,616 hourly rows, 613 MB) is not tracked in the repository because of its size. Download it from the v1.0.0 GitHub Release asset `merged_output.1.csv`, then rename the downloaded file to `merged_output.csv`. It is the merged NSRDB SUNY-India product for Bangladesh, 2000-2014, covering 53 areas. The source data are available from the National Solar Radiation Database (https://nsrdb.nrel.gov/). Direct download: https://github.com/mahbubul-haq-bhuiyan/Solar_Radiation_ESN_CNN/releases/download/v1.0.0/merged_output.1.csv
+`merged_output.csv` (6,881,616 hourly rows, 613 MB) is not tracked in the repository because of its size. Download it from the v1.0.0 GitHub Release asset. It is the merged NSRDB SUNY-India product for Bangladesh, 2000-2014, covering 53 areas. The source data are available from the National Solar Radiation Database (https://nsrdb.nrel.gov/). Direct download: https://github.com/mahbubul-haq-bhuiyan/Solar_Radiation_ESN_CNN/releases/download/v1.0.0/merged_output.csv
 
 Release page: https://github.com/mahbubul-haq-bhuiyan/Solar_Radiation_ESN_CNN/releases/tag/v1.0.0
 
 Place `merged_output.csv` next to the scripts before running them. Each audit script reads `merged_output.csv` from its own folder, and the notebook path can be set with `DATA_PATH`.
+
+
 
 ## Requirements
 
